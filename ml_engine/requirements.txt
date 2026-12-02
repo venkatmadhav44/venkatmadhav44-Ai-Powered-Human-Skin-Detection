@@ -1,0 +1,10 @@
+torch
+torchvision
+timm
+opencv-python-headless
+scikit-learn
+pandas
+numpy
+matplotlib
+pillow
+grad-cam

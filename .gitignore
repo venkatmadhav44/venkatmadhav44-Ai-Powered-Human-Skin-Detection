@@ -1,0 +1,8 @@
+﻿node_modules/
+.venv/
+venv/
+__pycache__/
+*.db
+
+SkinDisNet_2.zip
+SkinDisNet_2/

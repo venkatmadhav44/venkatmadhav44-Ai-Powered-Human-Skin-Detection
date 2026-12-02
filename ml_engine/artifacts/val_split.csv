@@ -1,0 +1,343 @@
+image_path,folder_name,label,patient_id,class_idx
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Atopic Dermatitis (AD)\AD (10).jpg,Atopic Dermatitis (AD),Atopic Dermatitis,P_003,0
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Atopic Dermatitis (AD)\AD (15).jpg,Atopic Dermatitis (AD),Atopic Dermatitis,P_005,0
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Atopic Dermatitis (AD)\AD (16).jpg,Atopic Dermatitis (AD),Atopic Dermatitis,P_005,0
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Atopic Dermatitis (AD)\AD (17).jpg,Atopic Dermatitis (AD),Atopic Dermatitis,P_005,0
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Atopic Dermatitis (AD)\AD (18).jpg,Atopic Dermatitis (AD),Atopic Dermatitis,P_005,0
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Atopic Dermatitis (AD)\AD (19).jpg,Atopic Dermatitis (AD),Atopic Dermatitis,P_005,0
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Atopic Dermatitis (AD)\AD (20).jpg,Atopic Dermatitis (AD),Atopic Dermatitis,P_005,0
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Atopic Dermatitis (AD)\AD (21).jpg,Atopic Dermatitis (AD),Atopic Dermatitis,P_005,0
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Atopic Dermatitis (AD)\AD (22).jpg,Atopic Dermatitis (AD),Atopic Dermatitis,P_006,0
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Atopic Dermatitis (AD)\AD (23).jpg,Atopic Dermatitis (AD),Atopic Dermatitis,P_006,0
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Atopic Dermatitis (AD)\AD (24).jpg,Atopic Dermatitis (AD),Atopic Dermatitis,P_006,0
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Atopic Dermatitis (AD)\AD (25).jpg,Atopic Dermatitis (AD),Atopic Dermatitis,P_006,0
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Atopic Dermatitis (AD)\AD (8).jpg,Atopic Dermatitis (AD),Atopic Dermatitis,P_003,0
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Atopic Dermatitis (AD)\AD (9).jpg,Atopic Dermatitis (AD),Atopic Dermatitis,P_003,0
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (1).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_016,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (148).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_050,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (149).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_050,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (15).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_019,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (150).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_050,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (151).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_050,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (156).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_052,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (157).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_052,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (16).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_019,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (160).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_054,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (161).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_054,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (162).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_054,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (163).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_054,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (164).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_054,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (165).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_054,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (17).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_019,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (176).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_057,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (177).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_057,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (18).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_019,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (183).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_059,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (184).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_059,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (185).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_059,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (19).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_019,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (2).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_016,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (260).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_077,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (261).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_077,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (262).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_077,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (263).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_077,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (264).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_077,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (265).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_077,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (266).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_077,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (267).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_077,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (268).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_077,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (269).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_077,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (270).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_077,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (271).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_077,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (299).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_084,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (3).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_016,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (300).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_084,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (31).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_023,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (313).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_088,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (314).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_088,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (32).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_023,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (33).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_023,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (337).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_096,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (338).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_096,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (339).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_096,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (34).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_023,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (340).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_097,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (341).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_097,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (342).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_097,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (35).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_023,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (36).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_023,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (363).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_104,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (364).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_104,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (365).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_104,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (366).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_104,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (368).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_106,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (369).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_106,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (37).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_023,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (370).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_106,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (371).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_106,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (372).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_106,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (390).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_112,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (391).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_113,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (392).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_113,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (4).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_016,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (423).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_119,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (424).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_119,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (425).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_119,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (426).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_120,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (427).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_120,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (428).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_120,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (429).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_120,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (430).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_120,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (431).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_120,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (432).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_120,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (433).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_120,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (462).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_124,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (463).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_124,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (464).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_124,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (465).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_124,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (466).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_124,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (467).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_124,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (468).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_124,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (469).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_124,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (470).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_124,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (471).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_124,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (472).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_124,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (61).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_031,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (62).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_031,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (63).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_031,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (64).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_031,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (65).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_031,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Contact Dermatitis (CD)\CD (66).jpg,Contact Dermatitis (CD),Contact Dermatitis,P_031,1
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (125).jpg,Eczema (EC),Eczema,P_177,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (126).jpg,Eczema (EC),Eczema,P_177,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (127).jpg,Eczema (EC),Eczema,P_178,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (128).jpg,Eczema (EC),Eczema,P_178,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (129).jpg,Eczema (EC),Eczema,P_178,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (130).jpg,Eczema (EC),Eczema,P_178,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (131).jpg,Eczema (EC),Eczema,P_178,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (132).jpg,Eczema (EC),Eczema,P_178,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (133).jpg,Eczema (EC),Eczema,P_178,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (154).jpg,Eczema (EC),Eczema,P_188,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (155).jpg,Eczema (EC),Eczema,P_188,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (169).jpg,Eczema (EC),Eczema,P_194,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (170).jpg,Eczema (EC),Eczema,P_194,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (203).jpg,Eczema (EC),Eczema,P_202,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (204).jpg,Eczema (EC),Eczema,P_202,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (205).jpg,Eczema (EC),Eczema,P_202,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (206).jpg,Eczema (EC),Eczema,P_202,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (234).jpg,Eczema (EC),Eczema,P_207,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (235).jpg,Eczema (EC),Eczema,P_207,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (302).jpg,Eczema (EC),Eczema,P_217,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (303).jpg,Eczema (EC),Eczema,P_217,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (304).jpg,Eczema (EC),Eczema,P_217,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (305).jpg,Eczema (EC),Eczema,P_217,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (306).jpg,Eczema (EC),Eczema,P_217,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (307).jpg,Eczema (EC),Eczema,P_218,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (308).jpg,Eczema (EC),Eczema,P_218,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (309).jpg,Eczema (EC),Eczema,P_218,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (31).jpg,Eczema (EC),Eczema,P_137,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (310).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (311).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (312).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (313).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (314).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (315).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (316).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (317).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (318).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (319).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (32).jpg,Eczema (EC),Eczema,P_137,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (320).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (321).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (322).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (323).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (324).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (325).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (326).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (327).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (328).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (329).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (33).jpg,Eczema (EC),Eczema,P_137,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (330).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (331).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (332).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (333).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (334).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (335).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (336).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (337).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (338).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (339).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (340).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (341).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (342).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (343).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (344).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (345).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (346).jpg,Eczema (EC),Eczema,P_219,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (37).jpg,Eczema (EC),Eczema,P_139,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (38).jpg,Eczema (EC),Eczema,P_139,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (39).jpg,Eczema (EC),Eczema,P_140,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (396).jpg,Eczema (EC),Eczema,P_228,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (4).jpg,Eczema (EC),Eczema,P_127,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (402).jpg,Eczema (EC),Eczema,P_230,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (403).jpg,Eczema (EC),Eczema,P_230,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (404).jpg,Eczema (EC),Eczema,P_230,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (405).jpg,Eczema (EC),Eczema,P_230,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (420).jpg,Eczema (EC),Eczema,P_233,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (421).jpg,Eczema (EC),Eczema,P_233,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (422).jpg,Eczema (EC),Eczema,P_233,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (423).jpg,Eczema (EC),Eczema,P_233,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (424).jpg,Eczema (EC),Eczema,P_233,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (425).jpg,Eczema (EC),Eczema,P_233,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (46).jpg,Eczema (EC),Eczema,P_144,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (47).jpg,Eczema (EC),Eczema,P_144,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (5).jpg,Eczema (EC),Eczema,P_127,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (53).jpg,Eczema (EC),Eczema,P_148,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (54).jpg,Eczema (EC),Eczema,P_148,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (55).jpg,Eczema (EC),Eczema,P_148,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (6).jpg,Eczema (EC),Eczema,P_128,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (69).jpg,Eczema (EC),Eczema,P_156,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (7).jpg,Eczema (EC),Eczema,P_129,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (72).jpg,Eczema (EC),Eczema,P_158,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (73).jpg,Eczema (EC),Eczema,P_158,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Eczema (EC)\EC (74).jpg,Eczema (EC),Eczema,P_158,2
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (100).jpg,Scabies (SC),Scabies,P_262,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (101).jpg,Scabies (SC),Scabies,P_262,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (102).jpg,Scabies (SC),Scabies,P_262,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (106).jpg,Scabies (SC),Scabies,P_264,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (124).jpg,Scabies (SC),Scabies,P_270,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (125).jpg,Scabies (SC),Scabies,P_270,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (126).jpg,Scabies (SC),Scabies,P_270,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (127).jpg,Scabies (SC),Scabies,P_270,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (128).jpg,Scabies (SC),Scabies,P_271,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (130).jpg,Scabies (SC),Scabies,P_273,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (131).jpg,Scabies (SC),Scabies,P_273,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (132).jpg,Scabies (SC),Scabies,P_273,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (133).jpg,Scabies (SC),Scabies,P_273,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (142).jpg,Scabies (SC),Scabies,P_277,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (143).jpg,Scabies (SC),Scabies,P_277,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (158).jpg,Scabies (SC),Scabies,P_281,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (159).jpg,Scabies (SC),Scabies,P_281,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (16).jpg,Scabies (SC),Scabies,P_243,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (160).jpg,Scabies (SC),Scabies,P_281,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (161).jpg,Scabies (SC),Scabies,P_281,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (162).jpg,Scabies (SC),Scabies,P_281,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (165).jpg,Scabies (SC),Scabies,P_283,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (166).jpg,Scabies (SC),Scabies,P_283,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (167).jpg,Scabies (SC),Scabies,P_283,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (168).jpg,Scabies (SC),Scabies,P_284,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (169).jpg,Scabies (SC),Scabies,P_284,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (17).jpg,Scabies (SC),Scabies,P_243,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (170).jpg,Scabies (SC),Scabies,P_284,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (176).jpg,Scabies (SC),Scabies,P_288,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (177).jpg,Scabies (SC),Scabies,P_288,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (262).jpg,Scabies (SC),Scabies,P_309,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (263).jpg,Scabies (SC),Scabies,P_309,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (264).jpg,Scabies (SC),Scabies,P_309,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (265).jpg,Scabies (SC),Scabies,P_309,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (266).jpg,Scabies (SC),Scabies,P_309,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (283).jpg,Scabies (SC),Scabies,P_316,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (284).jpg,Scabies (SC),Scabies,P_316,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (285).jpg,Scabies (SC),Scabies,P_316,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (290).jpg,Scabies (SC),Scabies,P_318,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (308).jpg,Scabies (SC),Scabies,P_322,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (309).jpg,Scabies (SC),Scabies,P_322,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (310).jpg,Scabies (SC),Scabies,P_322,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (311).jpg,Scabies (SC),Scabies,P_322,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (312).jpg,Scabies (SC),Scabies,P_322,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (313).jpg,Scabies (SC),Scabies,P_322,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (314).jpg,Scabies (SC),Scabies,P_322,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (315).jpg,Scabies (SC),Scabies,P_322,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (316).jpg,Scabies (SC),Scabies,P_322,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (317).jpg,Scabies (SC),Scabies,P_322,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (36).jpg,Scabies (SC),Scabies,P_248,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (37).jpg,Scabies (SC),Scabies,P_248,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (38).jpg,Scabies (SC),Scabies,P_248,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (39).jpg,Scabies (SC),Scabies,P_248,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (40).jpg,Scabies (SC),Scabies,P_248,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (41).jpg,Scabies (SC),Scabies,P_248,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (85).jpg,Scabies (SC),Scabies,P_259,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (86).jpg,Scabies (SC),Scabies,P_259,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (87).jpg,Scabies (SC),Scabies,P_259,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (88).jpg,Scabies (SC),Scabies,P_259,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (89).jpg,Scabies (SC),Scabies,P_259,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (91).jpg,Scabies (SC),Scabies,P_261,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (92).jpg,Scabies (SC),Scabies,P_261,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (93).jpg,Scabies (SC),Scabies,P_262,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (94).jpg,Scabies (SC),Scabies,P_262,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (95).jpg,Scabies (SC),Scabies,P_262,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (96).jpg,Scabies (SC),Scabies,P_262,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (97).jpg,Scabies (SC),Scabies,P_262,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (98).jpg,Scabies (SC),Scabies,P_262,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Scabies (SC)\SC (99).jpg,Scabies (SC),Scabies,P_262,3
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Seborrheic Dermatitis (SD)\SD (11).jpg,Seborrheic Dermatitis (SD),Seborrheic Dermatitis,P_333,4
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Seborrheic Dermatitis (SD)\SD (12).jpg,Seborrheic Dermatitis (SD),Seborrheic Dermatitis,P_333,4
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Seborrheic Dermatitis (SD)\SD (13).jpg,Seborrheic Dermatitis (SD),Seborrheic Dermatitis,P_333,4
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Seborrheic Dermatitis (SD)\SD (14).jpg,Seborrheic Dermatitis (SD),Seborrheic Dermatitis,P_333,4
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Seborrheic Dermatitis (SD)\SD (15).jpg,Seborrheic Dermatitis (SD),Seborrheic Dermatitis,P_333,4
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Seborrheic Dermatitis (SD)\SD (16).jpg,Seborrheic Dermatitis (SD),Seborrheic Dermatitis,P_333,4
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Seborrheic Dermatitis (SD)\SD (20).jpg,Seborrheic Dermatitis (SD),Seborrheic Dermatitis,P_335,4
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Seborrheic Dermatitis (SD)\SD (21).jpg,Seborrheic Dermatitis (SD),Seborrheic Dermatitis,P_335,4
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Seborrheic Dermatitis (SD)\SD (22).jpg,Seborrheic Dermatitis (SD),Seborrheic Dermatitis,P_335,4
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Seborrheic Dermatitis (SD)\SD (23).jpg,Seborrheic Dermatitis (SD),Seborrheic Dermatitis,P_335,4
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Seborrheic Dermatitis (SD)\SD (57).jpg,Seborrheic Dermatitis (SD),Seborrheic Dermatitis,P_342,4
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Seborrheic Dermatitis (SD)\SD (58).jpg,Seborrheic Dermatitis (SD),Seborrheic Dermatitis,P_342,4
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Seborrheic Dermatitis (SD)\SD (59).jpg,Seborrheic Dermatitis (SD),Seborrheic Dermatitis,P_342,4
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Seborrheic Dermatitis (SD)\SD (62).jpg,Seborrheic Dermatitis (SD),Seborrheic Dermatitis,P_344,4
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Seborrheic Dermatitis (SD)\SD (63).jpg,Seborrheic Dermatitis (SD),Seborrheic Dermatitis,P_344,4
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (10).jpg,Tinea Corporis (TC),Tinea Corporis,P_351,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (105).jpg,Tinea Corporis (TC),Tinea Corporis,P_374,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (106).jpg,Tinea Corporis (TC),Tinea Corporis,P_374,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (107).jpg,Tinea Corporis (TC),Tinea Corporis,P_374,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (108).jpg,Tinea Corporis (TC),Tinea Corporis,P_374,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (109).jpg,Tinea Corporis (TC),Tinea Corporis,P_374,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (110).jpg,Tinea Corporis (TC),Tinea Corporis,P_374,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (111).jpg,Tinea Corporis (TC),Tinea Corporis,P_374,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (112).jpg,Tinea Corporis (TC),Tinea Corporis,P_374,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (113).jpg,Tinea Corporis (TC),Tinea Corporis,P_374,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (121).jpg,Tinea Corporis (TC),Tinea Corporis,P_377,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (122).jpg,Tinea Corporis (TC),Tinea Corporis,P_377,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (123).jpg,Tinea Corporis (TC),Tinea Corporis,P_377,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (124).jpg,Tinea Corporis (TC),Tinea Corporis,P_377,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (125).jpg,Tinea Corporis (TC),Tinea Corporis,P_377,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (146).jpg,Tinea Corporis (TC),Tinea Corporis,P_382,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (147).jpg,Tinea Corporis (TC),Tinea Corporis,P_382,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (148).jpg,Tinea Corporis (TC),Tinea Corporis,P_383,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (162).jpg,Tinea Corporis (TC),Tinea Corporis,P_388,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (163).jpg,Tinea Corporis (TC),Tinea Corporis,P_388,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (164).jpg,Tinea Corporis (TC),Tinea Corporis,P_388,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (165).jpg,Tinea Corporis (TC),Tinea Corporis,P_388,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (166).jpg,Tinea Corporis (TC),Tinea Corporis,P_388,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (191).jpg,Tinea Corporis (TC),Tinea Corporis,P_397,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (192).jpg,Tinea Corporis (TC),Tinea Corporis,P_397,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (193).jpg,Tinea Corporis (TC),Tinea Corporis,P_398,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (194).jpg,Tinea Corporis (TC),Tinea Corporis,P_398,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (195).jpg,Tinea Corporis (TC),Tinea Corporis,P_399,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (196).jpg,Tinea Corporis (TC),Tinea Corporis,P_399,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (241).jpg,Tinea Corporis (TC),Tinea Corporis,P_411,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (242).jpg,Tinea Corporis (TC),Tinea Corporis,P_411,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (243).jpg,Tinea Corporis (TC),Tinea Corporis,P_411,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (244).jpg,Tinea Corporis (TC),Tinea Corporis,P_411,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (245).jpg,Tinea Corporis (TC),Tinea Corporis,P_411,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (246).jpg,Tinea Corporis (TC),Tinea Corporis,P_411,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (25).jpg,Tinea Corporis (TC),Tinea Corporis,P_356,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (252).jpg,Tinea Corporis (TC),Tinea Corporis,P_414,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (253).jpg,Tinea Corporis (TC),Tinea Corporis,P_414,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (254).jpg,Tinea Corporis (TC),Tinea Corporis,P_414,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (255).jpg,Tinea Corporis (TC),Tinea Corporis,P_414,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (256).jpg,Tinea Corporis (TC),Tinea Corporis,P_414,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (257).jpg,Tinea Corporis (TC),Tinea Corporis,P_414,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (258).jpg,Tinea Corporis (TC),Tinea Corporis,P_414,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (259).jpg,Tinea Corporis (TC),Tinea Corporis,P_414,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (26).jpg,Tinea Corporis (TC),Tinea Corporis,P_356,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (260).jpg,Tinea Corporis (TC),Tinea Corporis,P_414,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (27).jpg,Tinea Corporis (TC),Tinea Corporis,P_356,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (28).jpg,Tinea Corporis (TC),Tinea Corporis,P_356,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (71).jpg,Tinea Corporis (TC),Tinea Corporis,P_366,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (72).jpg,Tinea Corporis (TC),Tinea Corporis,P_366,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (73).jpg,Tinea Corporis (TC),Tinea Corporis,P_366,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (8).jpg,Tinea Corporis (TC),Tinea Corporis,P_351,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (83).jpg,Tinea Corporis (TC),Tinea Corporis,P_369,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (84).jpg,Tinea Corporis (TC),Tinea Corporis,P_369,5
+E:\interview project\skin disease\SkinDisNet_2\Preprocessed\Tinea Corporis (TC)\TC (9).jpg,Tinea Corporis (TC),Tinea Corporis,P_351,5
